@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+firmware/host_test/parity_test
+firmware/host_test/parity_test_forest
+firmware/host_test/*.bin
+firmware/host_test/*.csv
+firmware/esp32_pump_monitor/.pio/
